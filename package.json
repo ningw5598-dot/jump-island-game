@@ -1,0 +1,12 @@
+{
+  "name": "jump-island-game",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "tunnel": "node tunnel.js"
+  },
+  "devDependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}
